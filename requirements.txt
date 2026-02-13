@@ -1,0 +1,7 @@
+python-dotenv
+langchain>=0.3
+langchain-openai
+langchain-community
+faiss-cpu
+tiktoken
+pypdf
